@@ -34,6 +34,8 @@ import { MaterialDark } from '../themes/materialDark';
 import { MaterialLight } from '../themes/materialLight';
 import { PolychromaDark } from '../themes/polychromaDark';
 import { PolychromaLight } from '../themes/polychromaLight';
+import { RainbowDark } from '../themes/rainbowDark';
+import { RainbowLight } from '../themes/rainbowLight';
 import { SheetsDark } from '../themes/sheetsDark';
 import { SheetsLight } from '../themes/sheetsLight';
 import { themeOverridesOptionsWithOperatorsDef } from '../themes/themeOptionsDef';
@@ -58,6 +60,7 @@ export const themes: ThemeMap = {
     'ag-vivid-dark': simpleMemorize(() => new VividDark(), cacheCallback),
     'ag-material-dark': simpleMemorize(() => new MaterialDark(), cacheCallback),
     'ag-financial-dark': simpleMemorize(() => new FinancialDark(), cacheCallback),
+    'ag-rainbow-dark': simpleMemorize(() => new RainbowDark(), cacheCallback),
 
     // lightThemes,
     'ag-default': lightTheme,
@@ -66,6 +69,7 @@ export const themes: ThemeMap = {
     'ag-vivid': simpleMemorize(() => new VividLight(), cacheCallback),
     'ag-material': simpleMemorize(() => new MaterialLight(), cacheCallback),
     'ag-financial': simpleMemorize(() => new FinancialLight(), cacheCallback),
+    'ag-rainbow': simpleMemorize(() => new RainbowLight(), cacheCallback),
 };
 
 export const getChartTheme = simpleMemorize(createChartTheme, cacheCallback);
@@ -191,7 +195,9 @@ const themeNameValidator = union(
     'ag-material',
     'ag-material-dark',
     'ag-financial',
-    'ag-financial-dark'
+    'ag-financial-dark',
+    'ag-rainbow',
+    'ag-rainbow-dark'
 );
 
 function validateStructure(value: unknown) {
