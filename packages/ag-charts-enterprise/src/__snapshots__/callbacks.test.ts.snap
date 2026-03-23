@@ -1753,6 +1753,10 @@ exports[`AG-15850 activeChange waterfall mouse 2`] = `
       "dataIdKey": undefined,
       "datum": {
         "axisLabel": "Subtotal 1",
+        "externalDatum": {
+          "myX": "Positive 5",
+          "myY": 553,
+        },
         "index": 4,
         "myX": "Subtotal 1",
         "totalType": "subtotal",
@@ -1840,6 +1844,10 @@ exports[`AG-15850 activeChange waterfall setState 2`] = `
       "dataIdKey": undefined,
       "datum": {
         "axisLabel": "Subtotal 1",
+        "externalDatum": {
+          "myX": "Positive 5",
+          "myY": 553,
+        },
         "index": 4,
         "myX": "Subtotal 1",
         "totalType": "subtotal",
